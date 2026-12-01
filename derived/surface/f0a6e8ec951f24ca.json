@@ -19,6 +19,7 @@
  "perPath: /v1/ai/branding get security [{\"bearerAuth\":[]}]",
  "perPath: /v1/ai/conversations get security [{\"bearerAuth\":[]}]",
  "perPath: /v1/ai/conversations/{conversationId} get security [{\"bearerAuth\":[]}]",
+ "perPath: /v1/ai/feedback get security [{\"bearerAuth\":[]}]",
  "perPath: /v1/ai/generate-query post security [{\"bearerAuth\":[]}]",
  "perPath: /v1/ai/jobs post security [{\"bearerAuth\":[]}]",
  "perPath: /v1/ai/jobs/{jobId} get security [{\"bearerAuth\":[]}]",

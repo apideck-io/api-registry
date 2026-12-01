@@ -1,7 +1,7 @@
 [
- "perPath: /authorization/credentials get security [{\"appKey\":[],\"appToken\":[]},{\"VtexIdclientAutCookie\":[]}]",
- "perPath: /authorization/redirect get security [{\"appKey\":[],\"appToken\":[]},{\"VtexIdclientAutCookie\":[]}]",
- "perPath: /authorization/token post security [{\"appKey\":[],\"appToken\":[]},{\"VtexIdclientAutCookie\":[]}]",
+ "perPath: /authorization/credentials get security []",
+ "perPath: /authorization/redirect get security []",
+ "perPath: /authorization/token post security []",
  "perPath: /manifest get security []",
  "perPath: /payments post security [{\"appKey\":[],\"appToken\":[]},{\"VtexIdclientAutCookie\":[]}]",
  "perPath: /payments/{paymentId}/cancellations post security [{\"appKey\":[],\"appToken\":[]},{\"VtexIdclientAutCookie\":[]}]",

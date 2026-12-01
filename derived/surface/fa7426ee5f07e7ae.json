@@ -19,6 +19,7 @@
  "perPath: /automations/{id} patch security [{\"ApiKeyAuth\":[]}]",
  "perPath: /automations/{id}/analytics get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /automations/{id}/invoke post security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /automations/{id}/send-draft post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /books get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /books post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /books/{id} delete security [{\"ApiKeyAuth\":[]}]",

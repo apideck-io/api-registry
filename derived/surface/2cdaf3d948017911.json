@@ -228,6 +228,7 @@
  "perPath: /developer/v1/trips/{trip_id} get security [{\"oauth2\":[\"trips:read\"]}]",
  "perPath: /developer/v1/unified-requests get security [{\"oauth2\":[\"unified_requests:read\"]}]",
  "perPath: /developer/v1/unified-requests post security [{\"oauth2\":[\"unified_requests:write\"]}]",
+ "perPath: /developer/v1/unified-requests/change-requests post security [{\"oauth2\":[\"unified_requests:write\"]}]",
  "perPath: /developer/v1/unified-requests/{unified_request_id} delete security [{\"oauth2\":[\"unified_requests:write\"]}]",
  "perPath: /developer/v1/unified-requests/{unified_request_id} get security [{\"oauth2\":[\"unified_requests:read\"]}]",
  "perPath: /developer/v1/unified-requests/{unified_request_id} patch security [{\"oauth2\":[\"unified_requests:write\"]}]",
