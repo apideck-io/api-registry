@@ -257,7 +257,6 @@
  "perPath: /quickbooks-desktop/sales-tax-payment-checks/{id} get security [{\"BearerAuth\":[]}]",
  "perPath: /quickbooks-desktop/sales-tax-payment-checks/{id} post security [{\"BearerAuth\":[]}]",
  "perPath: /quickbooks-desktop/sales-tax-payment-checks/{id}/set-custom-fields post security [{\"BearerAuth\":[]}]",
- "perPath: /quickbooks-desktop/sales-tax-payment-checks/{id}/void post security [{\"BearerAuth\":[]}]",
  "perPath: /quickbooks-desktop/service-items get security [{\"BearerAuth\":[]}]",
  "perPath: /quickbooks-desktop/service-items post security [{\"BearerAuth\":[]}]",
  "perPath: /quickbooks-desktop/service-items/{id} get security [{\"BearerAuth\":[]}]",

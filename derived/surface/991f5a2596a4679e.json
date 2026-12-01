@@ -1,9 +1,7 @@
 [
  "perPath: /v2/actor-builds/{buildId} get security []",
- "perPath: /v2/actor-builds/{buildId}/openapi.json get security []",
  "perPath: /v2/actors/{actorId}/builds/default get security []",
  "perPath: /v2/actors/{actorId}/builds/{buildId} get security []",
- "perPath: /v2/actors/{actorId}/builds/{buildId}/openapi.json get security []",
  "perPath: /v2/browser-info delete security []",
  "perPath: /v2/browser-info get security []",
  "perPath: /v2/browser-info post security []",

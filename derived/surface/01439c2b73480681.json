@@ -1,5 +1,8 @@
 [
- "perPath: []",
+ "perPath: /api/v1/authorize post security [{\"BasicAuth\":[]}]",
+ "schemes.BasicAuth.description: \"HTTP Basic authentication. Use the Client ID as the username and the Client Secret as the password.\"",
+ "schemes.BasicAuth.scheme: \"basic\"",
+ "schemes.BasicAuth.type: \"http\"",
  "schemes.FlinksAuthKey.in: \"header\"",
  "schemes.FlinksAuthKey.name: \"flinks-auth-key\"",
  "schemes.FlinksAuthKey.type: \"apiKey\"",

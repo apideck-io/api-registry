@@ -346,8 +346,6 @@
  "perPath: /nebula/v1/license/amend post security [{\"client_credentials\":[\"write\"]},{\"user_permissions\":[\"account.manage\"]}]",
  "perPath: /nebula/v1/mdr/config get security [{\"client_credentials\":[\"read\"]},{\"user_permissions\":[\"mss.view\"]}]",
  "perPath: /nebula/v1/mdr/config post security [{\"client_credentials\":[\"write\"]},{\"user_permissions\":[\"mss.manage\"]}]",
- "perPath: /nebula/v1/mxdr/config/all get security [{\"client_credentials\":[\"read\"]},{\"user_permissions\":[\"xdr.view\"]}]",
- "perPath: /nebula/v1/mxdr/config/status get security [{\"client_credentials\":[\"read\"]},{\"user_permissions\":[\"xdr.view\"]}]",
  "perPath: /nebula/v1/notes get security [{\"client_credentials\":[\"read\"]},{\"user_permissions\":[\"notes.view\"]}]",
  "perPath: /nebula/v1/notes post security [{\"client_credentials\":[\"write\"]},{\"user_permissions\":[\"notes.manage\"]}]",
  "perPath: /nebula/v1/notes/{id} delete security [{\"client_credentials\":[\"write\"]},{\"user_permissions\":[\"notes.manage\"]}]",
