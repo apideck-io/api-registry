@@ -23,5 +23,5 @@
  "schemes.OAuth2.flows.clientCredentials.tokenUrl: \"https://api.knocommerce.com/api/oauth2/token\"",
  "schemes.OAuth2.type: \"oauth2\"",
  "security: null",
- "servers[0]: {\"description\":\"Production\",\"url\":\"https://app-api.knocommerce.com\"}"
+ "servers[0]: {\"description\":\"Production\",\"url\":\"https://api.knocommerce.com\"}"
 ]

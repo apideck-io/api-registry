@@ -162,6 +162,7 @@
  "perPath: /risk-scenarios/{riskScenarioId}/mappings/vendor-findings post security [{\"bearerAuth\":[]}]",
  "perPath: /risk-scenarios/{riskScenarioId}/submit-for-approval post security [{\"bearerAuth\":[]}]",
  "perPath: /risk-settings get security [{\"bearerAuth\":[]}]",
+ "perPath: /sla-settings get security [{\"bearerAuth\":[]}]",
  "perPath: /task-requirement-sets get security [{\"bearerAuth\":[]}]",
  "perPath: /task-requirement-sets post security [{\"bearerAuth\":[]}]",
  "perPath: /task-requirement-sets/custom-requirements get security [{\"bearerAuth\":[]}]",

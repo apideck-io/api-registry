@@ -110,6 +110,7 @@
  "perPath: /public/v1/exchange_rates/ get security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",
  "perPath: /public/v1/export-jobs/ get security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",
  "perPath: /public/v1/export-jobs/ post security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",
+ "perPath: /public/v1/export-jobs/latest/ get security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",
  "perPath: /public/v1/export-jobs/{job_id}/ get security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",
  "perPath: /public/v1/fixed-asset-classes/ get security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",
  "perPath: /public/v1/fixed-asset-classes/ post security [{\"ApiKeyAuth\":[]},{\"OAuth2\":[]}]",

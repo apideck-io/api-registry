@@ -82,6 +82,7 @@
  "perPath: /user_busy_times get security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",
  "perPath: /user_holiday_sets get security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",
  "perPath: /user_holiday_sets/{uuid} patch security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",
+ "perPath: /user_holidays get security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",
  "perPath: /user_meeting_limits get security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",
  "perPath: /user_meeting_limits patch security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",
  "perPath: /users/me get security [{\"oauth2\":[]},{\"personal_access_token\":[]}]",

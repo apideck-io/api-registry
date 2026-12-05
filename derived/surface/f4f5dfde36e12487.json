@@ -286,6 +286,7 @@
  "perPath: /console/v1/prompts/{id} delete security [{\"STATSIG-API-KEY\":[]}]",
  "perPath: /console/v1/prompts/{id} get security [{\"STATSIG-API-KEY\":[]}]",
  "perPath: /console/v1/prompts/{id} patch security [{\"STATSIG-API-KEY\":[]}]",
+ "perPath: /console/v1/prompts/{id}/eval_settings get security [{\"STATSIG-API-KEY\":[]}]",
  "perPath: /console/v1/prompts/{id}/eval_settings patch security [{\"STATSIG-API-KEY\":[]}]",
  "perPath: /console/v1/prompts/{id}/versions get security [{\"STATSIG-API-KEY\":[]}]",
  "perPath: /console/v1/prompts/{id}/versions post security [{\"STATSIG-API-KEY\":[]}]",

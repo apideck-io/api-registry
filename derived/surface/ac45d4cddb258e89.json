@@ -52,7 +52,12 @@
  "perPath: /tax-rates post security [{\"APIKey\":[]}]",
  "perPath: /tax-rates/{id} get security [{\"APIKey\":[]}]",
  "perPath: /tax-rates/{id} put security [{\"APIKey\":[]}]",
+ "perPath: /ucp/tokenize post security [{\"UCPPlatformKey\":[]}]",
  "perPath: /vop/verify post security [{\"APIKey\":[]}]",
+ "perPath: /webhooks get security [{\"APIKey\":[]}]",
+ "perPath: /webhooks post security [{\"APIKey\":[]}]",
+ "perPath: /webhooks/{id} delete security [{\"APIKey\":[]}]",
+ "perPath: /webhooks/{id} put security [{\"APIKey\":[]}]",
  "schemes.APIKey.description: \"The MONEI API uses API keys to authenticate requests. Each request must include your API key in the `Authorization` header. You can view and manage your API keys in the [MONEI Dashboard](https://dashboard.monei.com/settings/api). MONEI provides two types of API keys: test mode keys (prefixed with `pk_test_`) and live mode keys (prefixed with `pk_live_`).\\n\"",
  "schemes.APIKey.in: \"header\"",
  "schemes.APIKey.name: \"Authorization\"",
@@ -61,6 +66,10 @@
  "schemes.AccountId.in: \"header\"",
  "schemes.AccountId.name: \"MONEI-Account-ID\"",
  "schemes.AccountId.type: \"apiKey\"",
+ "schemes.UCPPlatformKey.description: \"A scoped `mk_test_` or `mk_live_` API key with the `ucpTokens:create` scope. Only MONEI-approved AI agent platform accounts can use this key to tokenize UCP payments.\"",
+ "schemes.UCPPlatformKey.in: \"header\"",
+ "schemes.UCPPlatformKey.name: \"Authorization\"",
+ "schemes.UCPPlatformKey.type: \"apiKey\"",
  "security[]: {\"APIKey\":[]}",
  "servers[0]: {\"description\":\"MONEI API v1\",\"url\":\"https://api.monei.com/v1\"}"
 ]
