@@ -1,0 +1,10 @@
+id: paymos
+name: "Paymos"
+apideck: false
+specs:
+  - name: "Paymos Merchant API"
+    url: "https://api.paymos.io/openapi/v1.json"
+    format: openapi-3.1
+    provenance: vendor
+    server: "https://api.paymos.io"
+    notes: "Official OpenAPI 3.1 specification for the Paymos Merchant API."
