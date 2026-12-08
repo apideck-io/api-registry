@@ -1,0 +1,10 @@
+id: vocalstack
+name: "VocalStack"
+apideck: false
+notes: "Spec served by the vendor (linked from its API documentation, https://api.vocalstack.com/docs/agents)."
+specs:
+  - name: "VocalStack API"
+    url: "https://api.vocalstack.com/v1/openapi.json"
+    format: openapi-3.1
+    provenance: vendor
+    server: "https://api.vocalstack.com"
