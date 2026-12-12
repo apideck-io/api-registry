@@ -1,4 +1,10 @@
 [
+ "perPath: /branding/account/website put security [{\"api-key\":[]}]",
+ "perPath: /branding/brand get security [{\"api-key\":[]}]",
+ "perPath: /branding/brand post security [{\"api-key\":[]}]",
+ "perPath: /branding/brand-fetch post security [{\"api-key\":[]}]",
+ "perPath: /branding/social-icons get security [{\"api-key\":[]}]",
+ "perPath: /branding/social-icons post security [{\"api-key\":[]}]",
  "perPath: /emailCampaigns get security [{\"api-key\":[]}]",
  "perPath: /emailCampaigns post security [{\"api-key\":[]}]",
  "perPath: /emailCampaigns/images post security [{\"api-key\":[]}]",

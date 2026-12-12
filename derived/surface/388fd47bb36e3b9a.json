@@ -74,6 +74,7 @@
  "perPath: /project-profile put security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",
  "perPath: /projects get security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",
  "perPath: /projects post security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",
+ "perPath: /projects/{project_id} patch security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",
  "perPath: /prompts get security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",
  "perPath: /prompts post security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",
  "perPath: /prompts/suggestions get security [{\"APIKeyHeader\":[]},{\"BearerAuth\":[]}]",

@@ -19,6 +19,8 @@
  "perPath: /stores/{storeId}/checkout-experiences/{checkoutExperienceId}/shipping-methods post security [{\"Bearer\":[]}]",
  "perPath: /stores/{storeId}/checkout-experiences/{checkoutExperienceId}/shipping-methods/{shippingMethodId} delete security [{\"Bearer\":[]}]",
  "perPath: /stores/{storeId}/checkout-experiences/{checkoutExperienceId}/shipping-methods/{shippingMethodId} put security [{\"Bearer\":[]}]",
+ "perPath: /stores/{storeId}/coverage-info get security []",
+ "perPath: /stores/{storeId}/coverage-products post security []",
  "perPath: /stores/{storeId}/custom/orders post security [{\"Bearer\":[]}]",
  "perPath: /stores/{storeId}/customer-subscriptions post security [{\"Bearer\":[]}]",
  "perPath: /stores/{storeId}/customers get security [{\"Bearer\":[]}]",

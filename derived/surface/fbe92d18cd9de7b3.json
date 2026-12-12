@@ -182,6 +182,8 @@
  "schemes.oauth2.flows.authorizationCode.scopes.[\"auth:write\"]: \"Write access to auth\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"database:read\"]: \"Read access to database\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"database:write\"]: \"Write access to database\"",
+ "schemes.oauth2.flows.authorizationCode.scopes.[\"database_token_access:read\"]: \"Read access to database token access\"",
+ "schemes.oauth2.flows.authorizationCode.scopes.[\"database_token_access:write\"]: \"Write access to database token access\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"domains:read\"]: \"Read access to domains\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"domains:write\"]: \"Write access to domains\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"edge_functions:read\"]: \"Read access to edge functions\"",

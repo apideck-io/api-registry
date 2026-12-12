@@ -298,7 +298,7 @@
  "perPath: /{administration_id}/webhooks/{id}/deactivate{format} patch security [{\"bearerAuth\":[\"settings\"]}]",
  "perPath: /{administration_id}/webhooks/{id}{format} delete security [{\"bearerAuth\":[\"settings\"]}]",
  "perPath: /{administration_id}/webhooks{format} get security [{\"bearerAuth\":[\"settings\"]}]",
- "perPath: /{administration_id}/webhooks{format} post security [{\"bearerAuth\":[\"settings\"]}]",
+ "perPath: /{administration_id}/webhooks{format} post security [{\"bearerAuth\":[\"bank\",\"documents\",\"estimates\",\"sales_invoices\",\"settings\",\"time_entries\"]}]",
  "perPath: /{administration_id}/workflows/{id}{format} get security [{\"bearerAuth\":[\"bank\"]},{\"bearerAuth\":[\"documents\"]},{\"bearerAuth\":[\"estimates\"]},{\"bearerAuth\":[\"sales_invoices\"]},{\"bearerAuth\":[\"settings\"]}]",
  "perPath: /{administration_id}/workflows{format} get security [{\"bearerAuth\":[\"bank\"]},{\"bearerAuth\":[\"documents\"]},{\"bearerAuth\":[\"estimates\"]},{\"bearerAuth\":[\"sales_invoices\"]},{\"bearerAuth\":[\"settings\"]}]",
  "schemes.bearerAuth.scheme: \"bearer\"",
