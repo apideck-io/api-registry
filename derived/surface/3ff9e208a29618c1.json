@@ -108,7 +108,6 @@
  "perPath: /api/external/v2/ledger_accounts post security [{\"oauth2\":[\"ledger_accounts:all\"]}]",
  "perPath: /api/external/v2/ledger_accounts/{id} get security [{\"oauth2\":[\"ledger_accounts:all\",\"ledger_accounts:readonly\"]}]",
  "perPath: /api/external/v2/ledger_accounts/{id} put security [{\"oauth2\":[\"ledger_accounts:all\"]}]",
- "perPath: /api/external/v2/ledger_attachments post security [{\"oauth2\":[\"ledger\"]}]",
  "perPath: /api/external/v2/ledger_entries get security [{\"oauth2\":[\"ledger_entries:all\",\"ledger_entries:readonly\"]}]",
  "perPath: /api/external/v2/ledger_entries post security [{\"oauth2\":[\"ledger_entries:all\"]}]",
  "perPath: /api/external/v2/ledger_entries/{id} get security [{\"oauth2\":[\"ledger_entries:all\",\"ledger_entries:readonly\"]}]",

@@ -88,6 +88,8 @@
  "perPath: /workspaces/{workspace_domain}/groups/{id} patch security [{\"oauth2\":[\"GROUP_WRITE\"]}]",
  "perPath: /workspaces/{workspace_domain}/integrations get security [{\"oauth2\":[\"INTEGRATION_READ\"]}]",
  "perPath: /workspaces/{workspace_domain}/integrations post security [{\"oauth2\":[\"INTEGRATION_WRITE\"]}]",
+ "perPath: /workspaces/{workspace_domain}/integrations/catalog get security [{\"oauth2\":[\"INTEGRATION_READ\"]}]",
+ "perPath: /workspaces/{workspace_domain}/integrations/catalog/{type} get security [{\"oauth2\":[\"INTEGRATION_READ\"]}]",
  "perPath: /workspaces/{workspace_domain}/integrations/{hash_id} delete security [{\"oauth2\":[\"INTEGRATION_MANAGE\"]}]",
  "perPath: /workspaces/{workspace_domain}/integrations/{hash_id} get security [{\"oauth2\":[\"INTEGRATION_READ\"]}]",
  "perPath: /workspaces/{workspace_domain}/integrations/{hash_id} patch security [{\"oauth2\":[\"INTEGRATION_WRITE\"]}]",

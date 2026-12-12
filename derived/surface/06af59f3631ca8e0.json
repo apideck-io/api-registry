@@ -24,6 +24,7 @@
  "perPath: /v1/companies/{companyId} delete security [{\"bearerApiKeyAuth\":[]}]",
  "perPath: /v1/companies/{companyId} get security [{\"bearerApiKeyAuth\":[]}]",
  "perPath: /v1/companies/{companyId} patch security [{\"bearerApiKeyAuth\":[]}]",
+ "perPath: /v1/company-researches post security [{\"bearerApiKeyAuth\":[]}]",
  "perPath: /v1/credits get security [{\"bearerApiKeyAuth\":[]}]",
  "perPath: /v1/dashboards get security [{\"bearerApiKeyAuth\":[]}]",
  "perPath: /v1/dashboards post security [{\"bearerApiKeyAuth\":[]}]",

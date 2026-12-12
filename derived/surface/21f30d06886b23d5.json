@@ -80,7 +80,6 @@
  "perPath: /unstable/admin/teams/{teamID}/ban delete security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",
  "perPath: /unstable/admin/teams/{teamID}/ban put security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",
  "perPath: /unstable/admin/teams/{teamID}/scheduling-labels put security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",
- "perPath: /unstable/admin/templates/aliases get security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",
  "perPath: /unstable/admin/templates/aliases post security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",
  "perPath: /unstable/admin/templates/aliases/resolve post security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",
  "perPath: /unstable/admin/templates/aliases/{aliasID} delete security [{\"AdminApiKeyAuth\":[]},{\"AdminJWTAuth\":[]}]",

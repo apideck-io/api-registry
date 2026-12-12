@@ -227,7 +227,7 @@
  "perPath: /3.0/projects/{project_id}/milestones post security [{\"bearerAuth\":[\"project_edit\"]}]",
  "perPath: /3.0/projects/{project_id}/milestones/{milestone_id} delete security [{\"bearerAuth\":[\"project_edit\"]}]",
  "perPath: /3.0/projects/{project_id}/milestones/{milestone_id} get security [{\"bearerAuth\":[\"project_show\"]}]",
- "perPath: /3.0/projects/{project_id}/milestones/{milestone_id} post security [{\"bearerAuth\":[\"project_edit\"]}]",
+ "perPath: /3.0/projects/{project_id}/milestones/{milestone_id} patch security [{\"bearerAuth\":[\"project_edit\"]}]",
  "perPath: /3.0/projects/{project_id}/packages get security [{\"bearerAuth\":[\"project_show\"]}]",
  "perPath: /3.0/projects/{project_id}/packages post security [{\"bearerAuth\":[\"project_edit\"]}]",
  "perPath: /3.0/projects/{project_id}/packages/{package_id} delete security [{\"bearerAuth\":[\"project_edit\"]}]",

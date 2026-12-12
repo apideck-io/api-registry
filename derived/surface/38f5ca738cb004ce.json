@@ -9,6 +9,7 @@
  "perPath: /api/gasManager/policy/{id}/status put security [{\"BearerAuth\":[]}]",
  "perPath: /api/gasManager/policy/{id}/webhookSigningKey get security [{\"BearerAuth\":[]}]",
  "perPath: /api/gasManager/policy/{id}/webhookSigningKey/reset post security [{\"BearerAuth\":[]}]",
+ "perPath: /api/gasManager/team-limits get security [{\"BearerAuth\":[]}]",
  "schemes.BearerAuth.scheme: \"bearer\"",
  "schemes.BearerAuth.type: \"http\"",
  "security: null",

@@ -1,6 +1,7 @@
 [
  "perPath: /rest/api/3/agents/bulk/invoke/batch post security [{\"basicAuth\":[]},{\"OAuth2\":[\"write:jira-work\"]}]",
  "perPath: /rest/api/3/agents/bulk/invoke/uniform post security [{\"basicAuth\":[]},{\"OAuth2\":[\"write:jira-work\"]}]",
+ "perPath: /rest/api/3/agents/sessions/search post security [{\"basicAuth\":[]},{\"OAuth2\":[\"read:jira-work\"]}]",
  "perPath: /rest/api/3/announcementBanner get security [{\"basicAuth\":[]},{\"OAuth2\":[\"manage:jira-configuration\"]}]",
  "perPath: /rest/api/3/announcementBanner put security [{\"basicAuth\":[]},{\"OAuth2\":[\"manage:jira-configuration\"]}]",
  "perPath: /rest/api/3/app/field/context/configuration/list post security [{\"basicAuth\":[]},{\"OAuth2\":[\"manage:jira-configuration\"]}]",
@@ -682,6 +683,7 @@
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:custom-field-contextual-configuration:jira\"]: \"Read custom field contextual configurations.\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:dashboard.property:jira\"]: \"View dashboard properties.\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:dashboard:jira\"]: \"View dashboards.\"",
+ "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:development:jira\"]: \"View development information.\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:email-address:jira\"]: \"View email addresses of all users regardless of the user's profile visibility settings.\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:field-configuration-scheme:jira\"]: \"View field configuration schemes.\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"read:field-configuration:jira\"]: \"Read field configurations.\"",

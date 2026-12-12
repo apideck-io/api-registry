@@ -127,6 +127,7 @@
  "perPath: /api/v2/providers/{provider_name} get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/triggers get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/triggers/{trigger_id} get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
+ "perPath: /api/v2/triggers/{trigger_id}/logs get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/variables get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/variables patch security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/variables post security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",

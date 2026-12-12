@@ -34,6 +34,7 @@
  "perPath: /v1/event-patterns/by-name/{eventName} get security [{\"apiKey\":[]}]",
  "perPath: /v1/event-patterns/{eventPatternId} get security [{\"apiKey\":[]}]",
  "perPath: /v1/events/send post security [{\"apiKey\":[]}]",
+ "perPath: /v1/feedback post security [{\"apiKey\":[]}]",
  "perPath: /v1/footers get security [{\"apiKey\":[]}]",
  "perPath: /v1/footers post security [{\"apiKey\":[]}]",
  "perPath: /v1/footers/{footerId} delete security [{\"apiKey\":[]}]",

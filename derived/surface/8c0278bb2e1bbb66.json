@@ -1,6 +1,14 @@
 [
  "perPath: []",
- "schemes: null",
- "security: null",
+ "schemes.ApiKeyHeader.description: \"Dune API key sent in the X-Dune-Api-Key header. See https://docs.dune.com/api-reference/overview/authentication\"",
+ "schemes.ApiKeyHeader.in: \"header\"",
+ "schemes.ApiKeyHeader.name: \"X-Dune-Api-Key\"",
+ "schemes.ApiKeyHeader.type: \"apiKey\"",
+ "schemes.ApiKeyQuery.description: \"Dune API key sent as the api_key query parameter, an alternative to the X-Dune-Api-Key header.\"",
+ "schemes.ApiKeyQuery.in: \"query\"",
+ "schemes.ApiKeyQuery.name: \"api_key\"",
+ "schemes.ApiKeyQuery.type: \"apiKey\"",
+ "security[]: {\"ApiKeyHeader\":[]}",
+ "security[]: {\"ApiKeyQuery\":[]}",
  "servers[0]: {\"url\":\"https://api.dune.com/api\"}"
 ]

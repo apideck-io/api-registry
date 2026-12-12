@@ -16,6 +16,7 @@
  "perPath: /v3/profiles/fetch/refresh get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v3/profiles/search post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v3/relationships post security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /v3/relationships/profile post security [{\"ApiKeyAuth\":[]}]",
  "schemes.ApiKeyAuth.in: \"header\"",
  "schemes.ApiKeyAuth.name: \"x-api-key\"",
  "schemes.ApiKeyAuth.type: \"apiKey\"",

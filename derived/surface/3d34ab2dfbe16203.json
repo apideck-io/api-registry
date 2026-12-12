@@ -468,6 +468,7 @@
  "perPath: /project/participant/{id} put security [{\"tokenAuthScheme\":[]}]",
  "perPath: /project/projectActivity post security [{\"tokenAuthScheme\":[]}]",
  "perPath: /project/projectActivity/list delete security [{\"tokenAuthScheme\":[]}]",
+ "perPath: /project/projectActivity/list post security [{\"tokenAuthScheme\":[]}]",
  "perPath: /project/projectActivity/{id} delete security [{\"tokenAuthScheme\":[]}]",
  "perPath: /project/projectActivity/{id} get security [{\"tokenAuthScheme\":[]}]",
  "perPath: /project/resourcePlanBudget get security [{\"tokenAuthScheme\":[]}]",

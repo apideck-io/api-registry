@@ -18,6 +18,8 @@
  "perPath: /v1/notes/{note_id}/transcript delete security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/notes/{note_id}/transcript get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/spaces get security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /v1/transcript-imports post security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /v1/transcript-imports/{note_id} get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/webhook-endpoints get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/webhook-endpoints post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/webhook-endpoints/{webhook_endpoint_id} delete security [{\"ApiKeyAuth\":[]}]",

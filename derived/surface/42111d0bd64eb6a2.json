@@ -6,6 +6,7 @@
  "perPath: /v1/batch/{batch_id}/output get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/batches get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/chat/completions post security [{\"HTTPBearer\":[]}]",
+ "perPath: /v1/decisions post security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/embeddings post security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/rerank post security [{\"HTTPBearer\":[]}]",
  "schemes.HTTPBearer.scheme: \"bearer\"",

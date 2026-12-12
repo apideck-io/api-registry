@@ -1,4 +1,5 @@
 [
+ "perPath: /v3/email-unsubscribe post security []",
  "perPath: /v3/shared-calls/{token} get security []",
  "schemes.ApiKeyAuth.in: \"header\"",
  "schemes.ApiKeyAuth.name: \"Authorization\"",

@@ -1,5 +1,10 @@
 [
  "perPath: /bulk_messages post security [{\"PauboxToken\":[]}]",
+ "perPath: /domains get security [{\"PauboxToken\":[]}]",
+ "perPath: /domains post security [{\"PauboxToken\":[]}]",
+ "perPath: /domains/{id} delete security [{\"PauboxToken\":[]}]",
+ "perPath: /domains/{id} get security [{\"PauboxToken\":[]}]",
+ "perPath: /domains/{id}/verify post security [{\"PauboxToken\":[]}]",
  "perPath: /dynamic_templates get security [{\"PauboxToken\":[]}]",
  "perPath: /dynamic_templates post security [{\"PauboxToken\":[]}]",
  "perPath: /dynamic_templates/{id} delete security [{\"PauboxToken\":[]}]",

@@ -35,7 +35,6 @@
  "nested: \"/MaterialOrders/Retrieve ALL MaterialOrders#request\" {\"isInherited\":false,\"type\":\"noauth\"}",
  "nested: \"/MaterialOrders/Retrieve a MaterialOrder#request\" {\"isInherited\":false,\"type\":\"noauth\"}",
  "nested: \"/MaterialOrders/Update a MaterialOrder#request\" {\"isInherited\":false,\"type\":\"noauth\"}",
- "nested: \"/Payments/Create a Payment#request\" {\"isInherited\":false,\"type\":\"noauth\"}",
  "nested: \"/Payments/Retrieve ALL Payments#request\" {\"isInherited\":false,\"type\":\"noauth\"}",
  "nested: \"/Products/Create a Product#request\" {\"isInherited\":false,\"type\":\"noauth\"}",
  "nested: \"/Products/Delete a Product#request\" {\"isInherited\":false,\"type\":\"noauth\"}",

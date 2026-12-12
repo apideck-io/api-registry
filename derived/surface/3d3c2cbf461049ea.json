@@ -5,6 +5,7 @@
  "perPath: /env/v1/accounts/{account-uuid}/environments/{environment-uuid}/ip-allowlist put security [{\"bearer\":[]}]",
  "perPath: /env/v2/accounts/{account-uuid}/clusters get security [{\"bearer\":[]}]",
  "perPath: /env/v2/accounts/{account-uuid}/environments get security [{\"bearer\":[]}]",
+ "perPath: /env/v3/accounts/{account-uuid}/environments get security [{\"bearer\":[]}]",
  "perPath: /iam/v1/accounts/{account-uuid}/groups get security [{\"bearer\":[]}]",
  "perPath: /iam/v1/accounts/{account-uuid}/groups post security [{\"bearer\":[]}]",
  "perPath: /iam/v1/accounts/{account-uuid}/groups/{group-uuid} delete security [{\"bearer\":[]}]",

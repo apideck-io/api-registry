@@ -66,6 +66,7 @@
  "perPath: /api/v2/friends/{friend} delete security []",
  "perPath: /api/v2/matches get security []",
  "perPath: /api/v2/matches/{match} get security []",
+ "perPath: /api/v2/matchmaking-pools/{pool}/user-chart/{user} get security []",
  "perPath: /api/v2/me/achievements/{achievementId} put security []",
  "perPath: /api/v2/me/beatmapset-favourites get security []",
  "perPath: /api/v2/me/download-quota-check get security []",

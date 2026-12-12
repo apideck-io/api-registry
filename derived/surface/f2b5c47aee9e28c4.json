@@ -10,6 +10,7 @@
  "perPath: /invoices/by_shipment_id/{shipmentId} get security [{\"BearerAuth\":[]}]",
  "perPath: /invoices/modified_since get security [{\"BearerAuth\":[]}]",
  "perPath: /invoices/{invoiceId} get security [{\"BearerAuth\":[]}]",
+ "perPath: /invoices/{invoiceId}/pdf get security [{\"BearerAuth\":[]}]",
  "perPath: /quotes post security [{\"BearerAuth\":[]}]",
  "perPath: /rebills get security [{\"BearerAuth\":[]}]",
  "perPath: /rebills/by_shipment_id/{shipmentId} get security [{\"BearerAuth\":[]}]",

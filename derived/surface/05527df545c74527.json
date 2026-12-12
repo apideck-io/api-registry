@@ -1,4 +1,5 @@
 [
+ "perPath: /manifest get security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]},{}]",
  "perPath: /sitemap/{indexId} get security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "perPath: /sitemap/{indexId}/page/{pageId} get security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "schemes.CentralAuthSessionProvider-Session.description: \"MediaWiki Session ID cookie.\\nNote: Write operations using this method also require a CSRF token to be submitted in the request body.\"",

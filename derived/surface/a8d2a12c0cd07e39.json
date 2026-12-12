@@ -1,5 +1,6 @@
 [
- "perPath: []",
+ "perPath: /models get security []",
+ "perPath: /models/{model_name} get security []",
  "schemes.ApiKeyAuth.description: \"An API Key is required to call Pinecone APIs. Get yours from the [console](https://app.pinecone.io/).\"",
  "schemes.ApiKeyAuth.in: \"header\"",
  "schemes.ApiKeyAuth.name: \"Api-Key\"",

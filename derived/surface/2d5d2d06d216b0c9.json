@@ -63,6 +63,7 @@
  "perPath: /v1/runs post security [{\"bearer_auth\":[]}]",
  "perPath: /v1/runs/{id} get security [{\"bearer_auth\":[]}]",
  "perPath: /v1/runs/{id}/feedback post security [{\"bearer_auth\":[]}]",
+ "perPath: /v1/runs/{id}/resume post security [{\"bearer_auth\":[]}]",
  "perPath: /v1/runs/{id}/stream get security [{\"bearer_auth\":[]}]",
  "perPath: /v1/signals get security [{\"bearer_auth\":[]}]",
  "perPath: /v1/signals post security [{\"bearer_auth\":[]}]",

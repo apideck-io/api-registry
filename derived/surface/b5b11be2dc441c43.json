@@ -156,6 +156,7 @@
  "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid} get [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline\"]}]",
  "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/log get [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline\"]}]",
  "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/logs/{log_uuid} get [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline\"]}]",
+ "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/start post [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline:write\"]}]",
  "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/test_reports get [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline\"]}]",
  "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/test_reports/test_cases get [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline\"]}]",
  "perOp: /repositories/{workspace}/{repo_slug}/pipelines/{pipeline_uuid}/steps/{step_uuid}/test_reports/test_cases/{test_case_uuid}/test_case_reasons get [{\"api_key\":[]},{\"basic\":[]},{\"oauth2\":[\"pipeline\"]}]",

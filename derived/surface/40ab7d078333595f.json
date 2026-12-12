@@ -1,5 +1,7 @@
 [
- "perPath: []",
+ "perPath: /tds/analytics/potential-notices get security []",
+ "perPath: /tds/analytics/potential-notices post security []",
+ "perPath: /tds/analytics/potential-notices/search post security []",
  "schemes: null",
  "security: null",
  "servers[0]: {\"url\":\"https://test-api.sandbox.co.in\"}",
