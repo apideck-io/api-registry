@@ -1,5 +1,6 @@
 [
  "perPath: /articleguidance/v0/source/validate get security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]},{}]",
+ "perPath: /articleguidance/v1/outline-draft/{types} post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "perPath: /articleguidance/v1/outlines get security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]},{}]",
  "perPath: /confirmedit/v0/hcaptcha/blocktoken post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "perPath: /dbsc/v0/refresh post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
@@ -52,6 +53,7 @@
  "perPath: /v1/transform/wikitext/to/lint post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]},{}]",
  "perPath: /v1/transform/wikitext/to/lint/{title} post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]},{}]",
  "perPath: /v1/transform/wikitext/to/lint/{title}/{revision} post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]},{}]",
+ "perPath: /wikimediaantiabuse/v0/mark/case/{case}/{verdict} post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "perPath: /wikimediaantiabuse/v0/mark/revision/{revision}/{tag}/{verdict} post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "perPath: /wikimediaantiabuse/v0/unmark/revision/{revision}/{tag}/{verdict} post security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",
  "perPath: /wikimediacampaignevents/v0/event_registration/{id}/grant_id delete security [{\"CentralAuthSessionProvider-Session\":[],\"CentralAuthSessionProvider-Token\":[],\"CentralAuthSessionProvider-UserID\":[]}]",

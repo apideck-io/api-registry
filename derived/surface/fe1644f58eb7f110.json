@@ -1,5 +1,6 @@
 [
  "perPath: /api/embed-url/external-user * [{\"url\":\"https://api.retool.com\"}]",
+ "perPath: /api/embed-url/external-user/revoke * [{\"url\":\"https://api.retool.com\"}]",
  "schemes.BearerAuth.scheme: \"bearer\"",
  "schemes.BearerAuth.type: \"http\"",
  "security[]: {\"BearerAuth\":[]}",

@@ -2,6 +2,8 @@
  "perPath: /api/articles get security []",
  "perPath: /api/articles/latest get security []",
  "perPath: /api/articles/search get security []",
+ "perPath: /api/articles/{article_id}/notices get security []",
+ "perPath: /api/articles/{article_id}/notices/{id} get security []",
  "perPath: /api/articles/{id} get security []",
  "perPath: /api/articles/{username}/{slug} get security []",
  "perPath: /api/comments get security []",

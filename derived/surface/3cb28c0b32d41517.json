@@ -1,5 +1,7 @@
 [
- "perPath: []",
+ "perPath: /it/calculator/tax-pnl/crypto get security []",
+ "perPath: /it/calculator/tax-pnl/crypto post security []",
+ "perPath: /it/calculator/tax-pnl/crypto/sync post security []",
  "schemes: {}",
  "security[]: {}",
  "servers[0]: {\"description\":\"test\",\"url\":\"https://test-api.sandbox.co.in\"}",

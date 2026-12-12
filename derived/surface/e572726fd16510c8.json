@@ -47,6 +47,7 @@
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"roles.readonly\"]: \"View role data\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"titles.readonly\"]: \"View title data\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.[\"users.readonly\"]: \"View user data\"",
+ "schemes.OAuth2.flows.authorizationCode.scopes.[\"users.self\"]: \"Manage your own user settings\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.cards: \"View and manage card data\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.cost_centers: \"View and manage cost center data\"",
  "schemes.OAuth2.flows.authorizationCode.scopes.departments: \"View and manage department data\"",

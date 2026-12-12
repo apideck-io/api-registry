@@ -1,5 +1,6 @@
 [
  "perPath: /v1/auth/github-actions/token post security []",
+ "perPath: /v1/auth/sandbox/token post security []",
  "schemes.Bearer.bearerFormat: \"JWT\"",
  "schemes.Bearer.description: \"OAuth2 token for API authentication\"",
  "schemes.Bearer.scheme: \"bearer\"",

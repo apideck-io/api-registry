@@ -6,7 +6,6 @@
  "perPath: /bot_challenge post security []",
  "perPath: /bot_sessions get security []",
  "perPath: /bot_signup post security []",
- "perPath: /bot_signup/resend_magic_link post security []",
  "perPath: /calendar_connections get security [{\"bearerAuth\":[]}]",
  "perPath: /calendar_connections post security [{\"bearerAuth\":[]}]",
  "perPath: /calendar_connections/{id} delete security [{\"bearerAuth\":[]}]",

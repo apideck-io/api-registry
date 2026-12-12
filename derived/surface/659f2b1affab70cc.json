@@ -1,5 +1,6 @@
 [
- "perPath: []",
+ "perPath: /entries/draft/{journalNumber}/book post [{\"url\":\"https://apis.e-conomic.com/journalsapi/v2.0.0/\"}]",
+ "perPath: /entries/draft/{journalNumber}/bookWithDateInterval post [{\"url\":\"https://apis.e-conomic.com/journalsapi/v2.0.0/\"}]",
  "schemes.X-AgreementGrantToken.description: \"Agreement grant token needed to access the endpoints.\"",
  "schemes.X-AgreementGrantToken.in: \"header\"",
  "schemes.X-AgreementGrantToken.name: \"X-AgreementGrantToken\"",
