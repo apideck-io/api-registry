@@ -1,0 +1,10 @@
+id: mint-3d
+name: "Mint"
+apideck: false
+specs:
+  - name: "Mint Public API"
+    url: "https://api.mint.gg/openapi.json"
+    format: openapi-3.1
+    provenance: vendor
+    server: "https://api.mint.gg/v1"
+    notes: "Official OpenAPI 3.1 contract for Mint's 3D Model, World, Material, and Asset Pack API."
