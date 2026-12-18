@@ -1,0 +1,11 @@
+id: health-vietnam
+name: "Health Vietnam"
+apideck: false
+specs:
+  - name: "Health Vietnam Medical & Clinical Reference API"
+    url: "https://healthvietnam.com/openapi.json"
+    format: openapi-3.1
+    provenance: vendor
+    server: "https://healthvietnam.com"
+    license: "CC-BY-4.0"
+    notes: "Public read-only OpenAPI 3.1 API (multilingual health guide search, 2-level medical knowledge graph, ICD-10/WHO ATC hubs, and clinical calculators) with CORS enabled and no authentication required. Educational reference only."
