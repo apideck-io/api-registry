@@ -217,6 +217,7 @@
  "perPath: /search-aliases get security [{\"oauth\":[\"search_alias_read\"]}]",
  "perPath: /search-aliases post security [{\"oauth\":[\"search_alias_write\"]}]",
  "perPath: /search-aliases/bulk-delete delete security [{\"oauth\":[\"search_alias_write\"]}]",
+ "perPath: /search-aliases/{searchTerm} delete security [{\"oauth\":[\"search_alias_write\"]}]",
  "perPath: /search-aliases/{searchTerm} get security [{\"oauth\":[\"search_alias_read\"]}]",
  "perPath: /search-aliases/{searchTerm} put security [{\"oauth\":[\"search_alias_write\"]}]",
  "perPath: /search-engines get security [{\"oauth\":[\"search_engine_read\"]}]",

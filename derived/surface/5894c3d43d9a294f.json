@@ -16,7 +16,6 @@
  "perPath: /lucca-api/employee-attributes/{id} delete security [{\"oAuth\":[\"employee-attributes.readwrite\"]}]",
  "perPath: /lucca-api/employee-attributes/{id} get security [{\"oAuth\":[\"employee-attributes.readonly\"]},{\"oAuth\":[\"employee-attributes.readwrite\"]}]",
  "perPath: /lucca-api/employee-attributes/{id} patch security [{\"oAuth\":[\"employee-attributes.readwrite\"]}]",
- "perPath: /lucca-api/employee-attributes/{id} put security [{\"oAuth\":[\"employee-attributes.readwrite\"]}]",
  "perPath: /lucca-api/employee-personal-records get security [{\"oAuth\":[\"employee-personal-records.readonly\"]},{\"oAuth\":[\"employee-personal-records.readwrite\"]}]",
  "perPath: /lucca-api/employee-personal-records/{id} get security [{\"oAuth\":[\"employee-personal-records.readonly\"]},{\"oAuth\":[\"employee-personal-records.readwrite\"]}]",
  "perPath: /lucca-api/employee-personal-records/{id} patch security [{\"oAuth\":[\"employee-personal-records.readwrite\"]}]",

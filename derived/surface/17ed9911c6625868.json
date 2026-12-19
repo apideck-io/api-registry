@@ -1,4 +1,5 @@
 [
+ "perPath: /v1/auth/github-actions/postgres post security []",
  "perPath: /v1/auth/github-actions/token post security []",
  "perPath: /v1/auth/sandbox/token post security []",
  "schemes.Bearer.bearerFormat: \"JWT\"",

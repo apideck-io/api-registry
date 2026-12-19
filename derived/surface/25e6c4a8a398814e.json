@@ -89,6 +89,7 @@
  "perPath: /v2/Project/Import/{importId} get security [{\"api_token\":[]}]",
  "perPath: /v2/Project/Schemes get security [{\"api_token\":[]}]",
  "perPath: /v2/Project/workflow-statuses get security [{\"api_token\":[]}]",
+ "perPath: /v2/Project/workflows get security [{\"api_token\":[]}]",
  "perPath: /v2/ProjectVersions get security [{\"api_token\":[]}]",
  "perPath: /v2/ProjectVersions/ask-ai-feedback post security [{\"api_token\":[]}]",
  "perPath: /v2/ProjectVersions/ask-eddy post security [{\"api_token\":[]}]",
