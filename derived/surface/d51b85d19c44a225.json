@@ -13,6 +13,7 @@
  "perPath: /v5.1/geolead/{searchId}/download get security [{\"api_key\":[]}]",
  "perPath: /v5.1/report/bad-email post security [{\"api_key\":[]}]",
  "perPath: /v5.1/reverse-email-lookup post security [{\"api_key\":[]}]",
+ "perPath: /v5.1/reverse-email-lookup/bulk post security [{\"api_key\":[]}]",
  "perPath: /v5.1/verify-email post security [{\"api_key\":[]}]",
  "schemes.api_key.in: \"header\"",
  "schemes.api_key.name: \"Authorization\"",

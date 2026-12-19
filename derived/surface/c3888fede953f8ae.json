@@ -24,6 +24,8 @@
  "perPath: /products post security [{\"api-key\":[]}]",
  "perPath: /products/batch post security [{\"api-key\":[]}]",
  "perPath: /products/{id} get security [{\"api-key\":[]}]",
+ "perPath: /products/{id}/alerts delete security [{\"api-key\":[]}]",
+ "perPath: /products/{id}/alerts/{type} delete security [{\"api-key\":[]}]",
  "perPath: /products/{id}/alerts/{type} post security [{\"api-key\":[]}]",
  "perPath: /wishlists get security [{\"api-key\":[]}]",
  "perPath: /wishlists/batch post security [{\"api-key\":[]}]",

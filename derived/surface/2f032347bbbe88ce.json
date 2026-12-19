@@ -50,5 +50,6 @@
  "schemes.appToken.name: \"X-VTEX-API-AppToken\"",
  "schemes.appToken.type: \"apiKey\"",
  "security: null",
- "servers[0]: {\"description\":\"VTEX server URL.\",\"url\":\"https://{accountName}.vtexpayments.com.br\",\"variables\":{\"accountName\":{\"default\":\"apiexamples\",\"description\":\"Name of the VTEX account. Used as part of the URL.\"}}}"
+ "servers[0]: {\"description\":\"VTEX server URL.\",\"url\":\"https://{accountName}.vtexpayments.com.br\",\"variables\":{\"accountName\":{\"default\":\"apiexamples\",\"description\":\"Name of the VTEX account. Used as part of the URL.\"}}}",
+ "servers[1]: {\"description\":\"VTEX Vault server URL.\",\"url\":\"https://{accountName}.vtexvault.com\",\"variables\":{\"accountName\":{\"default\":\"apiexamples\",\"description\":\"Name of the VTEX account. Used as part of the URL.\"}}}"
 ]

@@ -23,6 +23,7 @@
  "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.northamerica-northeast2.rep.googleapis.com/\",\"location\":\"northamerica-northeast2\"}",
  "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.us-central1.rep.googleapis.com/\",\"location\":\"us-central1\"}",
  "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.us-central2.rep.googleapis.com/\",\"location\":\"us-central2\"}",
+ "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.us-central6.rep.googleapis.com/\",\"location\":\"us-central6\"}",
  "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.us-east1.rep.googleapis.com/\",\"location\":\"us-east1\"}",
  "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.us-east4.rep.googleapis.com/\",\"location\":\"us-east4\"}",
  "endpoints[]: {\"description\":\"Regional Endpoint\",\"endpointUrl\":\"https://bigquery.us-east5.rep.googleapis.com/\",\"location\":\"us-east5\"}",
