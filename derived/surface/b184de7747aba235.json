@@ -335,6 +335,8 @@
  "schemes.oauth2.flows.authorizationCode.scopes.[\"custom_types:read\"]: \"View access to custom types\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"goals:read\"]: \"View access to goals\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"jobs:read\"]: \"View access to jobs\"",
+ "schemes.oauth2.flows.authorizationCode.scopes.[\"meeting_transcripts:read\"]: \"Read meeting transcripts\"",
+ "schemes.oauth2.flows.authorizationCode.scopes.[\"meetings:read\"]: \"Read meeting recaps\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"notifications:read\"]: \"View access to notifications\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"notifications:write\"]: \"Create and modify access to notifications\"",
  "schemes.oauth2.flows.authorizationCode.scopes.[\"ooo_entries:delete\"]: \"Delete access to OOO entries\"",

@@ -59,6 +59,7 @@
  "perPath: /models/requests/search get security [{\"readonlyApiKey\":[]}]",
  "perPath: /models/requests/{request_id}/payloads delete security [{\"fullApiKey\":[]}]",
  "perPath: /models/usage get security [{\"billingApiKey\":[]}]",
+ "perPath: /organization/audit-events get security [{\"fullApiKey\":[]}]",
  "perPath: /organization/billing-events get security [{\"billingApiKey\":[]}]",
  "perPath: /organization/focus get security [{\"billingApiKey\":[]}]",
  "perPath: /organization/teams get security [{\"billingApiKey\":[]}]",

@@ -37,6 +37,7 @@
  "perPath: /v1/projects/{ref}/analytics/endpoints/metrics get security [{\"bearer\":[]}]",
  "perPath: /v1/projects/{ref}/analytics/endpoints/usage.api-counts get security [{\"bearer\":[]}]",
  "perPath: /v1/projects/{ref}/analytics/endpoints/usage.api-requests-count get security [{\"bearer\":[]}]",
+ "perPath: /v1/projects/{ref}/analytics/metrics get security [{\"bearer\":[]}]",
  "perPath: /v1/projects/{ref}/api-keys get security [{\"bearer\":[]}]",
  "perPath: /v1/projects/{ref}/api-keys post security [{\"bearer\":[]}]",
  "perPath: /v1/projects/{ref}/api-keys/legacy get security [{\"bearer\":[]}]",

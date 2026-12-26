@@ -514,6 +514,7 @@
  "perPath: /api/workspaces/{workspace_id}/import/{resource_id}/ delete security [{\"JWT\":[]}]",
  "perPath: /api/workspaces/{workspace_id}/leave/ post security [{\"JWT\":[]}]",
  "perPath: /api/workspaces/{workspace_id}/permissions/ get security [{\"JWT\":[]}]",
+ "perPath: /api/workspaces/{workspace_id}/usage-permissions-subjects/ get security [{\"JWT\":[]}]",
  "perPath: /assistant/actions/ post security [{\"JWT\":[]}]",
  "perPath: /assistant/chat/ get security [{\"JWT\":[]}]",
  "perPath: /assistant/chat/{chat_uuid}/cancel/ delete security [{\"JWT\":[]}]",

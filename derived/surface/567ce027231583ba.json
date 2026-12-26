@@ -64,6 +64,7 @@
  "perPath: /tags get security [{\"bearer\":[]}]",
  "perPath: /tags/{id} delete security [{\"bearer\":[]}]",
  "perPath: /third-party-providers get security [{\"bearer\":[]}]",
+ "perPath: /third-party-providers/catalog get security [{\"bearer\":[]}]",
  "perPath: /third-party-providers/{id} get security [{\"bearer\":[]}]",
  "perPath: /third-party-providers/{id}/components get security [{\"bearer\":[]}]",
  "perPath: /third-party-services/maintenances get security [{\"bearer\":[]}]",

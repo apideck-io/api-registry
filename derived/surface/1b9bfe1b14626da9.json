@@ -77,6 +77,7 @@
  "perPath: /factory/{uid}/costs/per-pr/top get security [{\"bearerAuth\":[]}]",
  "perPath: /factory/{uid}/factory-roles get security [{\"bearerAuth\":[]}]",
  "perPath: /factory/{uid}/factory-roles patch security [{\"bearerAuth\":[]}]",
+ "perPath: /factory/{uid}/factory-roles/{user_uid} delete security [{\"bearerAuth\":[]}]",
  "perPath: /factory/{uid}/factory-roles/{user_uid} get security [{\"bearerAuth\":[]}]",
  "perPath: /factory/{uid}/factory-roles/{user_uid} put security [{\"bearerAuth\":[]}]",
  "perPath: /factory/{uid}/metrics get security [{\"bearerAuth\":[]}]",

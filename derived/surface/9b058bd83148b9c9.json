@@ -40,7 +40,6 @@
  "perPath: webhook:invoice.dunning_schedule_step_executed.standard post security []",
  "perPath: webhook:invoice.edited post security []",
  "perPath: webhook:invoice.edited.standard post security []",
- "perPath: webhook:invoice.invoice_date_elapsed post security []",
  "perPath: webhook:invoice.issue_failed post security []",
  "perPath: webhook:invoice.issue_failed.standard post security []",
  "perPath: webhook:invoice.issued post security []",
