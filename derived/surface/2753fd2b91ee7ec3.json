@@ -88,6 +88,7 @@
  "perPath: /api/v1/environment/import post security [{\"HTTPBearer\":[]}]",
  "perPath: /api/v1/event-type get security [{\"HTTPBearer\":[]}]",
  "perPath: /api/v1/event-type post security [{\"HTTPBearer\":[]}]",
+ "perPath: /api/v1/event-type/export/openapi.json get security [{\"HTTPBearer\":[]}]",
  "perPath: /api/v1/event-type/import/openapi post security [{\"HTTPBearer\":[]}]",
  "perPath: /api/v1/event-type/{event_type_name} delete security [{\"HTTPBearer\":[]}]",
  "perPath: /api/v1/event-type/{event_type_name} get security [{\"HTTPBearer\":[]}]",

@@ -13,6 +13,7 @@
  "perPath: /api/v2/assets/{asset_id}/state-store/{key} delete security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/assets/{asset_id}/state-store/{key} get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/assets/{asset_id}/state-store/{key} put security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
+ "perPath: /api/v2/assets/{asset_id}/watchers/{trigger_id} patch security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/auth/logout get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/backfills get security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",
  "perPath: /api/v2/backfills post security [{\"HTTPBearer\":[]},{\"OAuth2PasswordBearer\":[]}]",

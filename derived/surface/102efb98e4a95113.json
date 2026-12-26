@@ -11,6 +11,7 @@
  "perPath: /credits/purchases/SKILL.md get security []",
  "perPath: /credits/purchases/setup get security []",
  "perPath: /credits/purchases/{id} get security [{\"bearerAuth\":[]}]",
+ "perPath: /feedback post security [{\"apiKey\":[]},{}]",
  "perPath: /models/user get security [{\"bearer\":[]}]",
  "perPath: /presets get security [{\"apiKey\":[]}]",
  "perPath: /presets/{slug} delete security [{\"apiKey\":[]}]",

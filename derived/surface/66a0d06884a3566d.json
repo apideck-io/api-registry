@@ -40,6 +40,16 @@
  "nested: \"/Deals/Update Deal#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
  "nested: \"/Deals/Updates a specific deal note by its ID.#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
  "nested: \"/Deals/Validates the custom fields in a Deal.#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Create Form#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Delete Form#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Get Form Field Template#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Get Form Style#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Get Form#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/List Form Field Templates#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/List Forms#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Submit Form#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Update Form Style#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
+ "nested: \"/Forms/Update Form#request\" {\"bearer\":[{\"key\":\"token\",\"value\":\"{{bearerToken}}\"}],\"type\":\"bearer\"}",
  "scripts: []",
  "variables: baseUrl https://api.infusionsoft.com/services"
 ]

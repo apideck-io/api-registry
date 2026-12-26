@@ -1,4 +1,5 @@
 [
+ "perPath: /account/plugins/{name} get security [{\"oauth2\":[\"accounts.read\"]}]",
  "perPath: /accounting-codes get security [{\"oauth2\":[\"accounting-codes.read\"]}]",
  "perPath: /accounting-codes post security [{\"oauth2\":[\"accounting-codes.write\"]}]",
  "perPath: /accounting-codes/search post security [{\"oauth2\":[\"accounting-codes.read\"]}]",
@@ -94,7 +95,7 @@
  "perPath: /credit-notes/{creditNoteId}/discount-incl-taxes/{discountId} delete security [{\"oauth2\":[\"credit-notes.write\",\"discount-incl-taxes.read\"]}]",
  "perPath: /credit-notes/{creditNoteId}/discount-incl-taxes/{discountId} post security [{\"oauth2\":[\"credit-notes.write\",\"discount-incl-taxes.read\"]}]",
  "perPath: /credit-notes/{creditNoteId}/invoices/{invoiceId} delete security [{\"oauth2\":[\"credit-notes.write\",\"invoices.write\"]}]",
- "perPath: /credit-notes/{creditNoteId}/invoices/{invoiceId} post security [{\"oauth2\":[\"credit-notes.read\",\"invoices.read\"]}]",
+ "perPath: /credit-notes/{creditNoteId}/invoices/{invoiceId} post security [{\"oauth2\":[\"credit-notes.write\",\"invoices.write\"]}]",
  "perPath: /credit-notes/{creditNoteId}/primes/{primeId} delete security [{\"oauth2\":[\"credit-notes.write\",\"primes.read\"]}]",
  "perPath: /credit-notes/{creditNoteId}/primes/{primeId} post security [{\"oauth2\":[\"credit-notes.write\",\"primes.read\"]}]",
  "perPath: /credit-notes/{documentId}/files get security [{\"oauth2\":[\"credit-notes.read\",\"files.read\"]}]",
@@ -256,7 +257,7 @@
  "perPath: /invoices/{id}/smart-tags post security [{\"oauth2\":[\"invoices.write\",\"smart-tags.write\"]}]",
  "perPath: /invoices/{id}/validate post security [{\"oauth2\":[\"invoices.write\"]}]",
  "perPath: /invoices/{invoiceId}/credit-notes/{creditNoteId} delete security [{\"oauth2\":[\"credit-notes.write\",\"invoices.write\"]}]",
- "perPath: /invoices/{invoiceId}/credit-notes/{creditNoteId} post security [{\"oauth2\":[\"credit-notes.read\",\"invoices.read\"]}]",
+ "perPath: /invoices/{invoiceId}/credit-notes/{creditNoteId} post security [{\"oauth2\":[\"credit-notes.write\",\"invoices.write\"]}]",
  "perPath: /invoices/{invoiceId}/discount-incl-taxes/{discountId} delete security [{\"oauth2\":[\"discount-incl-taxes.read\",\"invoices.write\"]}]",
  "perPath: /invoices/{invoiceId}/discount-incl-taxes/{discountId} post security [{\"oauth2\":[\"discount-incl-taxes.read\",\"invoices.write\"]}]",
  "perPath: /invoices/{invoiceId}/primes/{primeId} delete security [{\"oauth2\":[\"invoices.write\",\"primes.read\"]}]",

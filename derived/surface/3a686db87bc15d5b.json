@@ -52,6 +52,8 @@
  "perPath: /v1/datasets/credentials post security [{\"Bearer\":[]}]",
  "perPath: /v1/jobs/search post security [{\"Bearer\":[]}]",
  "perPath: /v1/jobs/search/count post security [{\"Bearer\":[]}]",
+ "perPath: /v2/companies/insights post security [{\"Bearer\":[]}]",
+ "perPath: /v2/jobs/insights post security [{\"Bearer\":[]}]",
  "schemes.Bearer.scheme: \"bearer\"",
  "schemes.Bearer.type: \"http\"",
  "security: null",
