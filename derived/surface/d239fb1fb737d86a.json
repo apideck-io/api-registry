@@ -1,6 +1,8 @@
 [
  "perPath: /v2/agents/access get security []",
  "perPath: /v2/agents/access post security [{\"mppPayment\":[]},{\"x402Payment\":[]}]",
+ "perPath: /v2/agents/access/sessions post security [{\"bearerAuth\":[]},{}]",
+ "perPath: /v2/agents/access/sessions/{id} get security [{\"agentAccessPollingCode\":[]}]",
  "perPath: /v2/brands/batch post security [{\"bearerAuth\":[]}]",
  "perPath: /v2/brands/crypto/{symbol} get security [{\"bearerAuth\":[]},{\"mppPayment\":[]},{\"x402Payment\":[]}]",
  "perPath: /v2/brands/domain/{domain} get security [{\"bearerAuth\":[]},{\"mppPayment\":[]},{\"x402Payment\":[]}]",
@@ -13,6 +15,9 @@
  "perPath: /v2/context/{domain} get security [{\"bearerAuth\":[]},{\"mppPayment\":[]},{\"x402Payment\":[]}]",
  "perPath: /v2/search/{name} get security [{\"clientId\":[]}]",
  "perPath: /v2/viewer get security [{\"bearerAuth\":[]}]",
+ "schemes.agentAccessPollingCode.description: \"The `pollingCode` of an agent access session, from `POST /v2/agents/access/sessions`. It collects that one session's credential and nothing else; it is not an API key.\"",
+ "schemes.agentAccessPollingCode.scheme: \"bearer\"",
+ "schemes.agentAccessPollingCode.type: \"http\"",
  "schemes.bearerAuth.scheme: \"bearer\"",
  "schemes.bearerAuth.type: \"http\"",
  "schemes.clientId.description: \"Your Brand Search client ID, sent as the `c` query parameter. Get one at https://developers.brandfetch.com.\"",

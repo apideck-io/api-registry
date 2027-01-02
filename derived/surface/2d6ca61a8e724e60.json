@@ -6,6 +6,7 @@
  "perPath: /accountHolders/{id}/taxForms get security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]},{\"clientKey\":[]}]",
  "perPath: /accountHolders/{id}/transactionRules get security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]},{\"clientKey\":[]}]",
  "perPath: /balanceAccounts post security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]},{\"clientKey\":[]}]",
+ "perPath: /balanceAccounts/{balanceAccountId}/closeSalesDay post security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]}]",
  "perPath: /balanceAccounts/{balanceAccountId}/payoutSchedules get security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]}]",
  "perPath: /balanceAccounts/{balanceAccountId}/payoutSchedules post security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]}]",
  "perPath: /balanceAccounts/{balanceAccountId}/payoutSchedules/{id} delete security [{\"ApiKeyAuth\":[]},{\"BasicAuth\":[]}]",

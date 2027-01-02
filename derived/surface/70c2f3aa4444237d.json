@@ -1,6 +1,8 @@
 [
  "perPath: /v1/bing/search get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/bing/search post security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /v1/brave/ai get security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /v1/brave/ai post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/brave/images get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/brave/images post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/brave/search get security [{\"ApiKeyAuth\":[]}]",
@@ -9,6 +11,7 @@
  "perPath: /v1/brave/videos post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/duckduckgo/search get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/duckduckgo/search post security [{\"ApiKeyAuth\":[]}]",
+ "perPath: /v1/feedback post security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/finder/google-countries get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/finder/google-languages get security [{\"ApiKeyAuth\":[]}]",
  "perPath: /v1/finder/google-locations get security [{\"ApiKeyAuth\":[]}]",

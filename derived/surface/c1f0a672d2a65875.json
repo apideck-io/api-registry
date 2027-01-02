@@ -1,5 +1,5 @@
 [
- "perPath: []",
+ "perPath: /meetingParticipants/closeCaptionControls post security [{\"bearer-key\":[]}]",
  "schemes.bearer-key.bearerFormat: \"JWT\"",
  "schemes.bearer-key.description: \"e.g. Bearer YOUR_AUTHORIZATION_TOKEN\"",
  "schemes.bearer-key.scheme: \"bearer\"",

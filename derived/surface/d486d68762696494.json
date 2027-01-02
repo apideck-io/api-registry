@@ -13,6 +13,7 @@
  "perPath: /calendar_connections/{id} patch security [{\"bearerAuth\":[]}]",
  "perPath: /calendar_connections/{id}/meetings get security [{\"bearerAuth\":[]}]",
  "perPath: /calendar_connections/{id}/meetings/{meeting_id} patch security [{\"bearerAuth\":[]}]",
+ "perPath: /global_ip_health_check_types get security []",
  "perPath: /llm_token_gateway/spend/events get security [{\"telnyxApiKey\":[]}]",
  "perPath: /llm_token_gateway/spend/summary get security [{\"telnyxApiKey\":[]}]",
  "perPath: /llm_token_gateway/token_groups get security [{\"telnyxApiKey\":[]}]",

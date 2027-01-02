@@ -104,6 +104,7 @@
  "perPath: /api/v1/users/me/videos/{videoIdOrUUID}/rating get security [{\"OAuth2\":[]}]",
  "perPath: /api/v1/users/registrations get security [{\"OAuth2\":[\"admin\",\"moderator\"]}]",
  "perPath: /api/v1/users/registrations/{registrationId} delete security [{\"OAuth2\":[\"admin\",\"moderator\"]}]",
+ "perPath: /api/v1/users/registrations/{registrationId} put security [{\"OAuth2\":[\"admin\",\"moderator\"]}]",
  "perPath: /api/v1/users/registrations/{registrationId}/accept post security [{\"OAuth2\":[\"admin\",\"moderator\"]}]",
  "perPath: /api/v1/users/registrations/{registrationId}/reject post security [{\"OAuth2\":[\"admin\",\"moderator\"]}]",
  "perPath: /api/v1/users/revoke-token post security [{\"OAuth2\":[]}]",
