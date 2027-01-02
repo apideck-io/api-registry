@@ -28,6 +28,7 @@
  "perPath: /api/trims/v2/{id} get security [{\"bearerAuth\":[]}]",
  "perPath: /api/trims/{id} get security [{\"bearerAuth\":[]}]",
  "perPath: /api/vin/{vin} get security [{\"bearerAuth\":[]}]",
+ "perPath: /api/warranties/v2 get security [{\"bearerAuth\":[]}]",
  "perPath: /api/years get security [{\"bearerAuth\":[]}]",
  "perPath: /api/years/powersports get security [{\"bearerAuth\":[]}]",
  "perPath: /api/years/v2 get security [{\"bearerAuth\":[]}]",

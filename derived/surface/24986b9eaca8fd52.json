@@ -1,9 +1,16 @@
 [
  "perPath: /v3/email-unsubscribe post security []",
  "perPath: /v3/shared-calls/{token} get security []",
+ "perPath: /v3/users/self/voice/contact/confirm post security [{\"bearerAuth\":[]}]",
+ "perPath: /v3/users/self/voice/vcard-link get security [{\"bearerAuth\":[]}]",
+ "perPath: /voice-agent/contact get security [{\"bearerAuth\":[]}]",
+ "perPath: /voice-agent/contact/confirm post security []",
  "schemes.ApiKeyAuth.in: \"header\"",
  "schemes.ApiKeyAuth.name: \"Authorization\"",
  "schemes.ApiKeyAuth.type: \"apiKey\"",
+ "schemes.bearerAuth.bearerFormat: \"JWT\"",
+ "schemes.bearerAuth.scheme: \"bearer\"",
+ "schemes.bearerAuth.type: \"http\"",
  "security[]: {\"ApiKeyAuth\":[],\"ApiKeyHeader\":[]}",
  "servers: null"
 ]

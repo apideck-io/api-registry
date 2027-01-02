@@ -56,7 +56,6 @@
  "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs/{run_id} get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs/{run_id}/logic_steps get security [{\"HTTPBearer\":[]}]",
- "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs/{run_id}/logic_steps/{step_id}/logs get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs/{run_id}/logs get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs/{run_id}/tasks get security [{\"HTTPBearer\":[]}]",
  "perPath: /v1/accounts/{account_id}/environments/{environment_id}/rivers/{river_cross_id}/runs/{run_id}/variables get security [{\"HTTPBearer\":[]}]",

@@ -709,6 +709,7 @@
  "perPath: /providers/scim/{id}/ get security [{\"authentik\":[]}]",
  "perPath: /providers/scim/{id}/ patch security [{\"authentik\":[]}]",
  "perPath: /providers/scim/{id}/ put security [{\"authentik\":[]}]",
+ "perPath: /providers/scim/{id}/resource_types/ get security [{\"authentik\":[]}]",
  "perPath: /providers/scim/{id}/sync/object/ post security [{\"authentik\":[]}]",
  "perPath: /providers/scim/{id}/sync/status/ get security [{\"authentik\":[]}]",
  "perPath: /providers/scim/{id}/used_by/ get security [{\"authentik\":[]}]",

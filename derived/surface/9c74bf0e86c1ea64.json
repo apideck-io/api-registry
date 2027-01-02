@@ -17,6 +17,8 @@
  "perPath: /contacts/{id}/interest-subscriptions get security [{\"personalAccessToken\":[]}]",
  "perPath: /contacts/{id}/interest-subscriptions post security [{\"personalAccessToken\":[]}]",
  "perPath: /contacts/{id}/interest-subscriptions/{interest_id} delete security [{\"personalAccessToken\":[]}]",
+ "perPath: /contacts/{id}/open-tracking-consent get security [{\"personalAccessToken\":[]}]",
+ "perPath: /contacts/{id}/open-tracking-consent put security [{\"personalAccessToken\":[]}]",
  "perPath: /contacts/{id}/preferences get security [{\"personalAccessToken\":[]}]",
  "perPath: /contacts/{id}/sources get security [{\"personalAccessToken\":[]}]",
  "perPath: /contacts/{id}/unsubscribe post security [{\"personalAccessToken\":[]}]",

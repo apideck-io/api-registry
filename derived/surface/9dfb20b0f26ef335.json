@@ -14,6 +14,7 @@
  "perPath: /api/v2/cards/{card_id}/test_transactions/{transaction_id}/refund post security [{\"platformToken\":[]}]",
  "perPath: /api/v2/cards/{card_id}/test_transactions/{transaction_id}/reverse post security [{\"platformToken\":[]}]",
  "perPath: /api/v2/cards/{card_id}/topups post security [{\"platformToken\":[]}]",
+ "perPath: /api/v2/cards/{card_id}/wallet_provisioning post security [{\"platformToken\":[]}]",
  "perPath: /api/v2/company_wallet get security [{\"platformToken\":[]}]",
  "perPath: /api/v2/company_wallet/recoveries get security [{\"platformToken\":[]}]",
  "perPath: /api/v2/company_wallet/recoveries post security [{\"platformToken\":[]}]",

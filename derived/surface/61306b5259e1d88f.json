@@ -199,6 +199,7 @@
  "perPath: /rest/api/3/issue/{issueIdOrKey} delete security [{\"basicAuth\":[]},{\"OAuth2\":[\"write:jira-work\"]},{}]",
  "perPath: /rest/api/3/issue/{issueIdOrKey} get security [{\"basicAuth\":[]},{\"OAuth2\":[\"read:jira-work\"]},{}]",
  "perPath: /rest/api/3/issue/{issueIdOrKey} put security [{\"basicAuth\":[]},{\"OAuth2\":[\"write:jira-work\"]},{}]",
+ "perPath: /rest/api/3/issue/{issueIdOrKey}/agents/sessions/{conversationId}/repositories get security [{\"basicAuth\":[]},{\"OAuth2\":[\"read:jira-work\"]}]",
  "perPath: /rest/api/3/issue/{issueIdOrKey}/assignee put security [{\"basicAuth\":[]},{\"OAuth2\":[\"write:jira-work\"]},{}]",
  "perPath: /rest/api/3/issue/{issueIdOrKey}/attachments post security [{\"basicAuth\":[]},{\"OAuth2\":[\"write:jira-work\"]},{}]",
  "perPath: /rest/api/3/issue/{issueIdOrKey}/changelog get security [{\"basicAuth\":[]},{\"OAuth2\":[\"read:jira-work\"]},{}]",

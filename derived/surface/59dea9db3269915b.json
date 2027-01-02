@@ -21,6 +21,7 @@
  "perPath: /businesses/{fp_bid}/vault patch security [{\"Secret API Key\":[]}]",
  "perPath: /businesses/{fp_bid}/vault/decrypt post security [{\"Secret API Key\":[]}]",
  "perPath: /businesses/{fp_bid}/vault/validate post security [{\"Secret API Key\":[]}]",
+ "perPath: /businesses/{fp_bid}/vault/{identifier}/upload post security [{\"Secret API Key\":[]}]",
  "perPath: /businesses/{fp_bid}/vault/{identifier}/versions get security [{\"Secret API Key\":[\"preview:vault_versioning\"]}]",
  "perPath: /businesses/{fp_id}/label get security [{\"Secret API Key\":[]}]",
  "perPath: /businesses/{fp_id}/label post security [{\"Secret API Key\":[]}]",

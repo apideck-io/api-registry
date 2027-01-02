@@ -1,8 +1,12 @@
 [
  "perPath: []",
+ "schemes.Basic.description: \"Your client id as user name and your client secret as password, instead of a token.\"",
+ "schemes.Basic.scheme: \"basic\"",
+ "schemes.Basic.type: \"http\"",
  "schemes.OAuth2.flows.clientCredentials.scopes.pdfbroker: \"Scope to access the PdfBroker API.\"",
  "schemes.OAuth2.flows.clientCredentials.tokenUrl: \"https://login.pdfbroker.io/connect/token\"",
  "schemes.OAuth2.type: \"oauth2\"",
+ "security[]: {\"Basic\":[]}",
  "security[]: {\"OAuth2\":[\"pdfbroker\"]}",
  "servers: null"
 ]

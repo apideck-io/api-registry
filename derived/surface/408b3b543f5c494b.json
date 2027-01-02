@@ -1,5 +1,6 @@
 [
  "perPath: /api/credentials/revoke post security []",
+ "perPath: /oauth/revoke post security []",
  "schemes.bearerAuth.scheme: \"bearer\"",
  "schemes.bearerAuth.type: \"http\"",
  "security[]: {\"bearerAuth\":[]}",

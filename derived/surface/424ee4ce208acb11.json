@@ -1,4 +1,6 @@
 [
+ "perPath: /api/v1/accounts/{accountId}/tasks get security [{\"deprecated-iam-oauth2-schema\":[\"Desk.accounts.READ\",\"Desk.tasks.READ\"]},{\"iam-oauth2-schema\":[\"Desk.activities.tasks.READ\"]}]",
+ "perPath: /api/v1/contacts/{contactId}/tasks get security [{\"deprecated-iam-oauth2-schema\":[\"Desk.contacts.READ\",\"Desk.tasks.READ\"]},{\"iam-oauth2-schema\":[\"Desk.activities.tasks.READ\"]}]",
  "perPath: /api/v1/tasks get security [{\"deprecated-iam-oauth2-schema\":[\"Desk.tasks.READ\"]},{\"iam-oauth2-schema\":[\"Desk.activities.tasks.READ\"]}]",
  "perPath: /api/v1/tasks post security [{\"deprecated-iam-oauth2-schema\":[\"Desk.tasks.CREATE\"]},{\"iam-oauth2-schema\":[\"Desk.activities.tasks.CREATE\"]}]",
  "perPath: /api/v1/tasks/count get security [{\"deprecated-iam-oauth2-schema\":[\"Desk.tasks.READ\"]},{\"iam-oauth2-schema\":[\"Desk.activities.tasks.READ\"]}]",

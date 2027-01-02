@@ -21,6 +21,7 @@
  "perPath: /v1/experimental/accounts/set-purpose put security [{\"Authentication\":[\"experimental:chart-of-accounts:write\"]}]",
  "perPath: /v1/experimental/accounts/{accountId} delete security [{\"Authentication\":[\"experimental:chart-of-accounts:write\"]}]",
  "perPath: /v1/experimental/accounts/{accountId} get security [{\"Authentication\":[\"experimental:chart-of-accounts:read\"]}]",
+ "perPath: /v1/experimental/export-results post security [{\"Authentication\":[\"experimental:accounting-export:write\"]}]",
  "perPath: /v1/experimental/external-references get security [{\"Authentication\":[\"experimental:external-reference:read\"]}]",
  "perPath: /v1/experimental/external-references post security [{\"Authentication\":[\"experimental:external-reference:write\"]}]",
  "perPath: /v1/experimental/integrations/export-status get security [{\"Authentication\":[\"experimental:accounting-export:read\"]}]",

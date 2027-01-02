@@ -1,6 +1,18 @@
 [
- "perPath: []",
- "schemes: null",
- "security: null",
- "servers[0]: {\"description\":\"Listmonk Developement Server\",\"url\":\"http://localhost:9000/api\"}"
+ "perPath: /public/archive get security []",
+ "perPath: /public/captcha/altcha get security []",
+ "perPath: /public/lists get security []",
+ "perPath: /public/subscription post security []",
+ "perPath: /webhooks/bounce post [{\"url\":\"http://localhost:9000\"}]",
+ "perPath: /webhooks/service/{service} post [{\"url\":\"http://localhost:9000\"}]",
+ "perPath: /webhooks/service/{service} post security []",
+ "schemes.basicAuth.scheme: \"basic\"",
+ "schemes.basicAuth.type: \"http\"",
+ "schemes.tokenAuth.description: \"Use `token api_user:token`.\"",
+ "schemes.tokenAuth.in: \"header\"",
+ "schemes.tokenAuth.name: \"Authorization\"",
+ "schemes.tokenAuth.type: \"apiKey\"",
+ "security[]: {\"basicAuth\":[]}",
+ "security[]: {\"tokenAuth\":[]}",
+ "servers[0]: {\"description\":\"listmonk development server\",\"url\":\"http://localhost:9000/api\"}"
 ]

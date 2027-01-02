@@ -377,6 +377,7 @@
  "perPath: /me get security [{\"is_authenticated\":[]}]",
  "perPath: /me post security [{\"is_authenticated\":[]},{\"is_logged\":[]}]",
  "perPath: /partners/{partnerId} get security [{\"is_authenticated\":[]},{\"is_logged\":[]}]",
+ "perPath: /partners/{partnerId}/accessap/token post security [{\"is_authenticated\":[]},{\"is_logged\":[]}]",
  "perPath: /partners/{partnerId}/add/collaborator post security [{\"is_authenticated\":[]},{\"is_logged\":[]}]",
  "perPath: /partners/{partnerId}/add/policy post security [{\"is_authenticated\":[]},{\"is_logged\":[]}]",
  "perPath: /partners/{partnerId}/apps/{app_id}/apikey get security [{\"is_authenticated\":[]},{\"is_logged\":[]}]",

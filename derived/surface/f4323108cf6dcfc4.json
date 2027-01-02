@@ -1259,21 +1259,5 @@
  "[\"vendor-payments.yml\"].schemes.Zoho_Auth.flows.implicit.scopes.[\"ZohoBooks.vendorpayments.UPDATE\"]: \"Update Vendorpayments\"",
  "[\"vendor-payments.yml\"].schemes.Zoho_Auth.type: \"oauth2\"",
  "[\"vendor-payments.yml\"].security: null",
- "[\"vendor-payments.yml\"].servers[0]: {\"description\":\"API Endpoint\",\"url\":\"https://www.zohoapis.com/books/v3\"}",
- "[\"web-tabs.yml\"].perPath: /settings/portal/tabs get security [{\"Zoho_Auth\":[\"ZohoBooks.settings.READ\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs get security [{\"Zoho_Auth\":[\"ZohoBooks.settings.READ\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs post security [{\"Zoho_Auth\":[\"ZohoBooks.settings.CREATE\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs/{webtab_id} delete security [{\"Zoho_Auth\":[\"ZohoBooks.settings.DELETE\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs/{webtab_id} get security [{\"Zoho_Auth\":[\"ZohoBooks.settings.READ\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs/{webtab_id} put security [{\"Zoho_Auth\":[\"ZohoBooks.settings.UPDATE\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs/{webtab_id}/debug post security [{\"Zoho_Auth\":[\"ZohoBooks.settings.CREATE\"]}]",
- "[\"web-tabs.yml\"].perPath: /settings/tabs/{webtab_id}/status post security [{\"Zoho_Auth\":[\"ZohoBooks.settings.CREATE\"]}]",
- "[\"web-tabs.yml\"].schemes.Zoho_Auth.flows.implicit.authorizationUrl: \"https://accounts.zoho.com/oauth/v2/auth\"",
- "[\"web-tabs.yml\"].schemes.Zoho_Auth.flows.implicit.scopes.[\"ZohoBooks.settings.CREATE\"]: \"Create Settings\"",
- "[\"web-tabs.yml\"].schemes.Zoho_Auth.flows.implicit.scopes.[\"ZohoBooks.settings.DELETE\"]: \"Delete Settings\"",
- "[\"web-tabs.yml\"].schemes.Zoho_Auth.flows.implicit.scopes.[\"ZohoBooks.settings.READ\"]: \"Read Settings\"",
- "[\"web-tabs.yml\"].schemes.Zoho_Auth.flows.implicit.scopes.[\"ZohoBooks.settings.UPDATE\"]: \"Update Settings\"",
- "[\"web-tabs.yml\"].schemes.Zoho_Auth.type: \"oauth2\"",
- "[\"web-tabs.yml\"].security: null",
- "[\"web-tabs.yml\"].servers[0]: {\"description\":\"API Endpoint\",\"url\":\"https://www.zohoapis.com/books/v3\"}"
+ "[\"vendor-payments.yml\"].servers[0]: {\"description\":\"API Endpoint\",\"url\":\"https://www.zohoapis.com/books/v3\"}"
 ]
